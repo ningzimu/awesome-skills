@@ -180,6 +180,8 @@ After that, when a new task comes up, it checks this list and decides whether th
 
 - **[renzo1031/visio-automation-skill](https://github.com/renzo1031/visio-automation-skill)** — An MIT-licensed skill that creates and edits native, editable Visio diagrams with built-in shapes and glued connectors through COM automation; requires Windows and Microsoft Visio desktop.
 
+- **[Architectural Concept Design](https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design)** — Generates early-stage building layouts from a brief, checks spatial constraints, and exports DXF/PDF drawings, a furnished 3D model, and an area schedule.
+
 - **[ningzimu/handdrawn-tech-illustrations](https://github.com/ningzimu/handdrawn-tech-illustrations)** — Generates distinctive Chinese hand-drawn technical illustrations, visual concept explainers, and editorial cover art.
 
 - **[helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)** — Transforms abstract arguments, workplace dilemmas, and architectural concepts into minimalist hand-drawn illustrations starring the Xiaohei IP.
