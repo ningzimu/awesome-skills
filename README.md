@@ -66,6 +66,8 @@ After that, when a new task comes up, it checks this list and decides whether th
 
 - **[ateymoori/oh-my-android — android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check)** — MIT skill that lets coding agents check and drive an Android app's UI on an emulator or phone (dp-based UI tree, screenshots, dark mode, font scale, RTL) through the Oh My Android MCP server; requires the free macOS 26+ (Apple silicon) app plus the Android SDK; controlling the device needs Full Control enabled, and UI data read via MCP can be sent to the agent's model provider.
 
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — A suite of thirteen MIT agent skills for evidence-first coding (planning, testing, review), including prove-it, which requires running a real check after the last edit before reporting work as done; the skills copy over standalone, and an optional CLI adds session timing, screenshots and reports.
+
 ### Frontend & UI
 
 - **[UI Skills](https://www.ui-skills.com/)** — A design-engineering skill catalog for UI craft, accessibility, motion, and performance, accessible to agents via CLI and MCP.

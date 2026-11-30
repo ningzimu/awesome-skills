@@ -66,6 +66,8 @@
 
 - **[ateymoori/oh-my-android — android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check)** — MIT 许可的技能，让编码智能体通过 Oh My Android 的 MCP Server 在模拟器或真机上检查并操作 Android 应用界面（以 dp 为单位的 UI 树、截图、深色模式、字体缩放、RTL）；需安装免费的 macOS 26+（Apple silicon）应用及 Android SDK；控制设备需开启 Full Control，通过 MCP 读取的界面数据可能会发送给智能体的模型提供方。
 
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — 一套包含 13 个 MIT Agent Skills 的证据优先编程套件（规划、测试、审查），其中 prove-it 要求在最后一次修改之后先运行真实检查、再报告工作完成；技能可独立复制使用，可选 CLI 另提供会话计时、截图与报告。
+
 ### 前端与 UI
 
 - **[UI Skills](https://www.ui-skills.com/)** — 面向设计工程的专业 Skills 库，覆盖界面打磨、无障碍、动效与性能，并为 Agent 提供 CLI 与 MCP 接入。
