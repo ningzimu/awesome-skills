@@ -160,6 +160,8 @@ After that, when a new task comes up, it checks this list and decides whether th
 
 - **[nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin)** — Open-source SEO, GEO, and marketing skills for site audits, GA4 and Search Console analysis, and approval-gated ad changes across Google, Meta, X, LinkedIn, Reddit, and TikTok via the NotFair MCP.
 
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** - Free MIT-licensed Claude Code plugin for technical site audits and AI search visibility estimates that requires Claude Code access and has opt-out usage telemetry.
+
 ## Multimodal & Vision
 
 - **[liustack/modlens](https://github.com/liustack/modlens)** — Equips text-only coding agents with multimodal perception, translating pasted images, files, and URLs into structured OCR, layout, and semantic JSON.
