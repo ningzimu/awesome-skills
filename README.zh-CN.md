@@ -160,6 +160,8 @@
 
 - **[nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin)** — 开源的 SEO、GEO 与营销 Skills，覆盖网站审计、GA4 与 Search Console 分析，并通过 NotFair MCP 在 Google、Meta、X、LinkedIn、Reddit 与 TikTok 广告账户中执行经审批的变更。
 
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** - 免费的 MIT 许可插件，可在 Claude Code 中审计网站技术问题并估算 AI 搜索可见性，需要 Claude Code 使用权限，可关闭使用情况遥测。
+
 ## 多模态与视觉理解
 
 - **[liustack/modlens](https://github.com/liustack/modlens)** — 为纯文本编码 Agent 外挂多模态视觉能力，将剪贴板图片、本地文件与 URL 解析为结构化 OCR、版面和语义 JSON。
